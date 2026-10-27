@@ -51,6 +51,7 @@
   - Coordinated disclosure published by CERT/CC
 
   - Affects Windows Recovery Environment (WinRE) implementations where firmware protections may not be consistently enforced during recovery boot paths
+  - [CVE-2026-116638](https://www.cve.org/CVERecord?id=CVE-2026-116638)
 
   - Research article: https://beafn28.es/articulos/winre-uefi-bypass
 
