@@ -139,7 +139,6 @@ DockerLabs        Elevator, Pequeñas Mentirosas
 <br>
 
 [![blog](https://img.shields.io/badge/beafn28.es-00ff88?style=for-the-badge&labelColor=000000)](https://beafn28.es)
-[![research](https://img.shields.io/badge/research-00ff88?style=for-the-badge&labelColor=000000)](https://beafn28.es/research)
 [![meetup](https://img.shields.io/badge/HTB_Salamanca-9fef00?style=for-the-badge&logo=hackthebox&logoColor=9fef00&labelColor=000000)](https://www.meetup.com/es-es/hack-the-box-meetup-salamanca-es/)
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000)](https://www.linkedin.com/in/beatriz-fresno-naumova-3797b931b)
 [![htb](https://img.shields.io/badge/hackthebox-9fef00?style=for-the-badge&logo=hackthebox&logoColor=9fef00&labelColor=000000)](https://app.hackthebox.com/profile/2070042)
