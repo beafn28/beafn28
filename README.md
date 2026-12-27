@@ -20,7 +20,7 @@
 ║   role        junior pentester @ Advens                         ║
 ║   studies     computer engineering, final year                  ║
 ║   focus       making the world safer by breaking things first   ║
-║   research    19 CVEs | 13 PoCs on Exploit-DB | 2 VU# CERT/CC   ║
+║   research    19 CVEs | 14 PoCs on Exploit-DB | 2 VU# CERT/CC   ║
 ║   disclosures 32+ responsible disclosures                       ║
 ║   interest    exploiting, quantum, crypto, reversing, malware   ║
 ║   founder     QryptLab, a quantum learning platform             ║
