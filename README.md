@@ -18,7 +18,7 @@
 ║   └─$ whoami                                                    ║
 ║                                                                 ║
 ║   role        junior pentester @ Advens                         ║
-║   studies     computer engineering, final year                  ║
+║   studies     computer engineering                ║
 ║   focus       making the world safer by breaking things first   ║
 ║   research    19 CVEs | 14 PoCs on Exploit-DB | 2 VU# CERT/CC   ║
 ║   disclosures 32+ responsible disclosures                       ║
