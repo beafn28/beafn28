@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=150&section=header&text=beafn28&fontSize=84&fontColor=00ff88&fontAlign=50&fontAlignY=52&stroke=00ff88&strokeWidth=2" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&pause=800&color=00FF88&center=true&vCenter=true&width=520&height=28&lines=junior+pentester+%40+Advens;vulnerability+researcher;CVE+author+and+PoC+developer;CTF+player+and+machine+creator" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&pause=800&color=00FF88&center=true&vCenter=true&width=520&height=28&lines=junior+pentester+%40+aDvens;vulnerability+researcher;CVE+author+and+PoC+developer;CTF+player+and+machine+creator" alt="typing" />
 
 </div>
 
@@ -17,8 +17,8 @@
 ║   ┌──(beafn28@kali)-[~]                                         ║
 ║   └─$ whoami                                                    ║
 ║                                                                 ║
-║   role        junior pentester @ Advens                         ║
-║   studies     computer engineering                ║
+║   role        junior pentester @ aDvens                         ║
+║   studies     computer engineering                              ║
 ║   focus       making the world safer by breaking things first   ║
 ║   research    19 CVEs | 14 PoCs on Exploit-DB | 2 VU# CERT/CC   ║
 ║   disclosures 32+ responsible disclosures                       ║
